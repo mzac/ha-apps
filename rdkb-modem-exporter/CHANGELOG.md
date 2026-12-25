@@ -4,6 +4,10 @@ This add-on's version is the version of the `rdkb-modem-exporter` image it runs.
 notes are in the
 [project changelog](https://github.com/mzac/rdkb-modem-exporter/blob/main/CHANGELOG.md).
 
+## 2.2.2
+
+* Follows the upstream release 2.2.2: https://github.com/mzac/rdkb-modem-exporter/releases/tag/v2.2.2
+
 ## 2.2.1
 
 * EMQX and other brokers the Supervisor does not know: new options `mqtt_tls`, `mqtt_tls_insecure`

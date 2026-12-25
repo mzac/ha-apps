@@ -1,5 +1,5 @@
 name: RDK-B Modem Exporter
-version: "2.2.1"
+version: "2.2.2"
 slug: rdkb-modem-exporter
 description: Signal stats, history and Home Assistant entities for RDK-B cable modems (XB6, XB7, XB8)
 url: https://github.com/mzac/rdkb-modem-exporter
